@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roteiro Completo Serra</title>
+  <style>
+    :root {
+      --bg: #f6f8f6;
+      --card: #ffffff;
+      --primary: #1f4e3d;
+      --accent: #2e7d5b;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --text: #1e2923;
+      --muted: #5a6b62;
+      --border: #dce5df;
+      --tag-bg: #e7f2ec;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 14px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 24px;
+      border-radius: 14px;
+      margin-bottom: 20px;
+    }
+    header h1 { font-size: 1.5rem; margin-bottom: 6px; }
+    header p { font-size: 0.95rem; opacity: 0.92; }
+    .grid-summary {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .stat-card h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .stat-card .value {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .stat-card p { font-size: 0.88rem; color: var(--muted); }
+    .info-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--accent);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .info-box.family { border-left-color: var(--warn); }
+    .info-box h2 { font-size: 1.1rem; color: var(--primary); margin-bottom: 10px; }
+    .info-box.family h2 { color: var(--warn); }
+    .info-box ul { padding-left: 18px; }
+    .info-box li { margin-bottom: 6px; font-size: 0.94rem; }
+    .stop-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .stop-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .time-badge {
+      background: var(--tag-bg);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .duration { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+    .stop-card h3 { font-size: 1.15rem; color: var(--primary); margin-bottom: 4px; }
+    .address { font-size: 0.88rem; color: var(--muted); margin-bottom: 12px; }
+    .details { list-style: none; }
+    .details li { margin-bottom: 8px; font-size: 0.94rem; }
+    .details strong { color: var(--primary); }
+    .alert-note {
+      background: var(--warn-bg);
+      color: #78350f;
+      font-size: 0.88rem;
+      padding: 8px 12px;
+      border-radius: 8px;
+      margin-top: 8px;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Roteiro Bate-Volta na Serra — Domingo, 13/12/2026</h1>
+      <p>Início às 07h00 no 1º destino • Encerramento entre 18h00 e 19h00 • Ordem econômica de carro</p>
+    </header>
+
+    <section class="grid-summary">
+      <div class="stat-card">
+        <h2>Quilometragem por Carro</h2>
+        <div class="value">~225 a 241 km</div>
+        <p>Estimativa total por veículo (ida + trechos na serra + retorno).</p>
+      </div>
+      <div class="stat-card">
+        <h2>Encontro e Saída</h2>
+        <div class="value">~04h45 na rota</div>
+        <p>Encontro entre Antônio Bezerra (Fortaleza) e Nova Metrópole (Caucaia) via CE-060.</p>
+      </div>
+      <div class="stat-card">
+        <h2>Passageiros e Veículos</h2>
+        <div class="value">2 Carros (8 pessoas)</div>
+        <p>Gestante, 1 amiga, 3 homens e 3 crianças (4 meses, 2 anos e 8 anos).</p>
+      </div>
+    </section>
+
+    <section class="info-box">
+      <h2>Quilometragem por Carro e Economia de Combustível</h2>
+      <ul>
+        <li><strong>Ida até o 1º destino (Mosteiro dos Jesuítas):</strong> ~111 km saindo de Antônio Bezerra (Fortaleza) ou ~105 km saindo de Nova Metrópole (Caucaia).</li>
+        <li><strong>Deslocamento interno na serra:</strong> ~31 km ao todo (Mosteiro &rarr; Cachoeira ~13,1 km &rarr; Centro/Vila Sobrados ~0,2 km &rarr; Museu EPCAR ~3,3 km &rarr; Chalé Nosso Sítio ~9,6 km &rarr; Sítio São Luís ~5,2 km).</li>
+        <li><strong>Volta do Sítio São Luís:</strong> ~99,4 km até Antônio Bezerra (Fortaleza) ou ~92,9 km até Nova Metrópole (Caucaia).</li>
+        <li><strong>Rota linear sem retornos:</strong> Baturité &rarr; Guaramiranga &rarr; Pacoti evita cruzar a serra duas vezes no mesmo dia.</li>
+        <li><strong>Direção econômica:</strong> Use freio-motor (marcha engatada) nas descidas íngremes para poupar gasolina e freios.</li>
+      </ul>
+    </section>
+
+    <section class="info-box family">
+      <h2>Organização para Gestante e Crianças (4 meses, 2 anos e 8 anos)</h2>
+      <ul>
+        <li><strong>Divisão nos 2 carros:</strong> Acomode bebê-conforto/cadeirinhas com folga e deixe bolsas de maternidade, trocas de roupa e lanches infantis de fácil acesso.</li>
+        <li><strong>Mochila essencial:</strong> Água gelada, frutas/snacks, fraldas, lenços, roupa de banho, toalhas, muda de roupa seca, casaco leve para o fim de tarde e calçado fechado aderente.</li>
+        <li><strong>Ritmo e pagamentos:</strong> Mantenha o olho no horário para encerrar entre 18h e 19h sem cansar as crianças; leve Pix e dinheiro trocado para pontos com sinal instável.</li>
+      </ul>
+    </section>
+
+    <article class="stop-card">
+      <div class="stop-header">
+        <span class="time-badge">07h00 – 08h00</span>
+        <span class="duration">Permanência: 1h00</span>
+      </div>
+      <h3>1. Mosteiro dos Jesuítas</h3>
+      <p class="address">Endereço: Sítio Olho d'Água, s/n - Zona Rural, Baturité - CE, 62760-000</p>
+      <ul class="details">
+        <li><strong>O que fazer:</strong> Caminhar pelos jardins, apreciar a vista da serra e conhecer a arquitetura histórica logo na abertura (entrada interna às 8h; referência de R$ 10,00).</li>
+        <li><strong>Como economizar:</strong> Leve café da manhã/lanche e água na mochila, pois não há venda de alimentos no local.</li>
+      </ul>
+      <div class="alert-note">Atenção: Acesso com trecho íngreme e sem pavimentação; não possui acessibilidade plena para carrinho de bebê (prefira canguru/sling ou colo).</div>
+    </article>
+
+    <article class="stop-card">
+      <div class="stop-header">
+        <span class="time-badge">08h25 – 12h10</span>
+        <span class="duration">Permanência: 3h45 (Tempo Estendido)</span>
+      </div>
+      <h3>2. Guara Park (Cachoeira do Perigo)</h3>
+      <p class="address">Endereço: Guaramiranga - CE, 62766-000</p>
+      <ul class="details">
+        <li><strong>O que fazer:</strong> Aproveitar a manhã inteira com banho na queda d'água, piscina natural e descanso na área do parque.</li>
+        <li><strong>Como economizar:</strong> Taxa única de acesso aproveitada por quase 4 horas; leve lanches e frutas para as crianças antes do almoço.</li>
+      </ul>
+      <div class="alert-note">Cuidado com o grupo: O acesso tem escadarias longas e pedras escorregadias/áreas fundas. Revezem a descida e a supervisão da gestante, do bebê de 4 meses e da criança de 2 anos.</div>
+    </article>
+
+    <article class="stop-card">
+      <div class="stop-header">
+        <span class="time-badge">12h15 – 13h30</span>
+        <span class="duration">Permanência: 1h15</span>
+      </div>
+      <h3>3. Almoço — Restaurante Sabor da Serra</h3>
+      <p class="address">Endereço: R. Joaquim Alves Nogueira, 68 - Centro, Guaramiranga - CE, 62766-000</p>
+      <ul class="details">
+        <li><strong>O que fazer:</strong> Almoçar no centro da cidade (em frente ao Marco Turístico) e fazer pausa para alimentação e troca das crianças.</li>
+        <li><strong>Como economizar:</strong> Peça a quentinha (referência de R$ 18,00), bem mais barata que os restaurantes turísticos da praça.</li>
+      </ul>
+    </article>
+
+    <article class="stop-card">
+      <div class="stop-header">
+        <span class="time-badge">13h35 – 14h15</span>
+        <span class="duration">Permanência: 40 min</span>
+      </div>
+      <h3>4. Vila Sobrados + Centro de Artesanato</h3>
+      <p class="address">Endereço: R. Prof. Júlio Holanda, 1 - Centro, Guaramiranga - CE, 62766-000</p>
+      <ul class="details">
+        <li><strong>O que fazer:</strong> Caminhar pelos sobrados coloridos ao lado da Igreja Matriz para fotos em grupo e visitar o Centro de Artesanato.</li>
+        <li><strong>Como economizar:</strong> Deixe os carros estacionados e vá a pé (~150 m do restaurante). Para lanche/sobremesa, opte por Churros do Chaves (R$ 9,00) ou Chocolate Quente no Centro de Artesanato (R$ 12,00).</li>
+      </ul>
+      <div class="alert-note">Cuidado: A rua tem calçamento de pedra irregular, que exige atenção com crianças pequenas e se estiver úmido.</div>
+    </article>
+
+    <article class="stop-card">
+      <div class="stop-header">
+        <span class="time-badge">14h25 – 15h55</span>
+        <span class="duration">Permanência: 1h30</span>
+      </div>
+      <h3>5. Museu EPCAR Turma 73/AFA/76 e Réplica Casa Santos Dumont</h3>
+      <p class="address">Endereço: Rodovia Guaramiranga / Baturité - CE, 62766-000</p>
+      <ul class="details">
+        <li><strong>O que fazer:</strong> Conhecer as aeronaves reais da Aeronáutica no pátio, tirar fotos no cockpit (ótima atração para a criança de 8 anos) e visitar a réplica da casa de Santos Dumont (fecha às 16h30).</li>
+        <li><strong>Como economizar:</strong> Ingresso acessível (referência de R$ 14,00); chegando às 14h25 dá para ver tudo sem pressa.</li>
+      </ul>
+    </article>
+
+    <article class="stop-card">
+      <div class="stop-header">
+        <span class="time-badge">16h15 – 17h15</span>
+        <span class="duration">Permanência: 1h00</span>
+      </div>
+      <h3>6. Hotel Chalé Nosso Sítio</h3>
+      <p class="address">Endereço: R. José Marinho de Góes, s/n - Centro, Pacoti - CE, 62770-000</p>
+      <ul class="details">
+        <li><strong>O que fazer:</strong> Passear pela área verde arborizada, tirar fotos na serra e conhecer o espaço do lago/pedalinho.</li>
+        <li><strong>Como economizar:</strong> Confirme antes pelo WhatsApp (85) 99927-5917 se há taxa de visitação/day-use para não hóspedes ou consumação mínima.</li>
+      </ul>
+    </article>
+
+    <article class="stop-card">
+      <div class="stop-header">
+        <span class="time-badge">17h30 – 18h45</span>
+        <span class="duration">Permanência: 1h15</span>
+      </div>
+      <h3>7. Sítio São Luís</h3>
+      <p class="address">Endereço: CE-253, Pacoti - CE, 62770-000</p>
+      <ul class="details">
+        <li><strong>O que fazer:</strong> Curtir o encerramento da tarde na serra antes de iniciar o retorno dentro da janela das 18h às 19h.</li>
+        <li><strong>Como economizar:</strong> Fica a apenas 5,2 km após o hotel na mesma direção, mantendo o roteiro linear sem gasto extra de combustível.</li>
+      </ul>
+    </article>
+
+    <footer>
+      Encerramento previsto entre 18h00 e 19h00 • Boa viagem!
+    </footer>
+  </div>
+</body>
+</html>
